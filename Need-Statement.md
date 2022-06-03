@@ -1,0 +1,2 @@
+Table 1: Questions and Answers
+|**SI NO**|**QUESTIONS**|**ANSWERS**|**OBJECTIVES\FUNCTIONS\CONSTRAINTS**|
