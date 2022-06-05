@@ -57,7 +57,8 @@ Design of automatic pesticide spraying machine which is fully automatic, machine
 Design a automatic pesticide spraying machine which is of lite-weight, machine should have specific dimension, the price range of the machine, time for the product should be in time, machine should be in automatic condition, machine should be durable.
 
 
-##1.5 Identifying Clients Function
+##  1.5 Identifying Clients Function
+|--|--|
 |SL.NO|Functions|
 |1|Storing pesticide|
 |2|Carrying water bottle|
