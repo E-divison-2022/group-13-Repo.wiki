@@ -38,7 +38,8 @@ Sl No. | Observation from Surveys | Requirements|
 |3|Machine should be user friendly|
 |4|It should have higher capacity|
 
-### Problem Defination Version 1.1:
+### Problem Defination Version 1.3:
+Design of automatic pesticide spraying machine which is fully automatic, machine should be portable, machine should be user friendly and it should have higher capacity.
 
 
 ## 1.4 Identifying clients constraints
@@ -52,7 +53,8 @@ Sl No. | Observation from Surveys | Requirements|
 |5|Machine should be in automatic condition|
 |6|Machine should be durable|
 
-### Problem Defination version 1.2
+### Problem Definition version 1.2
+Design a automatic pesticide spraying machine which is of lite-weight, machine should have specific dimension, the price range of the machine, time for the product should be in time, machine should be in automatic condition, machine should be durable.
 
 
 ##1.5 Identifying Clients Function
@@ -63,6 +65,7 @@ Sl No. | Observation from Surveys | Requirements|
 |4|Automatic movement|
 
 ### Problem Defination version 1.3
+Design a automatic pesticide spraying machine which stores pesticide, carries water bottles, capacity of the battery should be good and it should be of automatic movement 
 
 
 
