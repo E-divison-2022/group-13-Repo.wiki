@@ -1,4 +1,5 @@
 Table 1: Questions and Answers
+## 1.1 Question and Answer
 
 |**SI NO**|**QUESTIONS**|**ANSWERS**|**OBJECTIVES\FUNCTIONS\CONSTRAINTS**|
 |---------|-------------|-----------|------------------------------------|
@@ -58,7 +59,7 @@ Design a automatic pesticide spraying machine which is of lite-weight, machine s
 
 
 ##  1.5 Identifying Clients Function
-|--|--|
+ |--|--|
 |SL.NO|Functions|
 |1|Storing pesticide|
 |2|Carrying water bottle|
