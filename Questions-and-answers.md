@@ -59,8 +59,8 @@ Design a automatic pesticide spraying machine which is of lite-weight, machine s
 
 
 ##  1.5 Identifying Clients Function
- |--|--|
-|SL.NO|Functions|
+|SI.NO|Functions|
+|-----|---------|
 |1|Storing pesticide|
 |2|Carrying water bottle|
 |3|Capacity of battery|
