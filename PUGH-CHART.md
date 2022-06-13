@@ -20,4 +20,24 @@ Space|||| 
 Score(+) |   |   |   |   |  
 Score (-) |   |   |   |   |  
 Total |   |   |   |   |  
+## **Justification**
+|**SI NO**|**Objectives**|Score Allocated| Justification for score|
+|--|--|--|---|
+|01|Safety|||
+||Ease of use|||
+||Portability|||
+||Use of standard parts|||
+||Cost|||
+|02|Safety|||
+||Ease of use|||
+||Portability|||
+||Use of standard parts|||
+||Cost|||
+|03|Safety|||
+||Ease of use|||
+||Portability|||
+||Use of standard parts|||
+||Cost|||
+
+
 
